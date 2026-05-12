@@ -3,7 +3,7 @@
 
         <div class="container mx-auto w-[70%] space-y-5">
             <div class="flex items-center justify-around">
-                <h1 class="text-2xl font-bold">Edit Enrollment</h1>
+                <h1 class="text-2xl font-bold">Edit enrollment</h1>
                 <a href="{{route('enrollment.index')}}" class="bg-red-500 text-white p-2 rounded-lg px-4 py-2 hover:bg-red-600">Go back</a>
             </div>
             {{-- {{$course}} for testing purpose --}}

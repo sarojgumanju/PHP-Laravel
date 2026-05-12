@@ -8,7 +8,7 @@
             </div>
 
             <div class="flex justify-center ">
-                <table class="">
+                <table class="">  
                     <thead>
                         <tr class="bg-gray-300">
                             <th class="border px-4 py-2">ID</th>
